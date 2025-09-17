@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html class="alteco-page" lang="ru">
+
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Main</title>
+    <meta name="keywords" content="" />
+    <meta name="description" content="" />
+    <link rel="stylesheet" href="./css/main-db90dd2f78.css" />
+    <link rel="stylesheet" href="./css/second-5925e82324.css" />
+  </head>
+
+  <body class="alteco-body">
+    <div class="preloader">
+      <svg class="preloader__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+        <rect fill="#4F5CFF" stroke="#4F5CFF" stroke-width="26" width="30" height="30" x="25" y="85">
+          <animate attributeName="opacity" calcMode="spline" dur="2.7" values="1;0;1;" keySplines=".5 0 .5 1;.5 0 .5 1" repeatCount="indefinite" begin="-.4"></animate>
+        </rect>
+        <rect fill="#4F5CFF" stroke="#4F5CFF" stroke-width="26" width="30" height="30" x="85" y="85">
+          <animate attributeName="opacity" calcMode="spline" dur="2.7" values="1;0;1;" keySplines=".5 0 .5 1;.5 0 .5 1" repeatCount="indefinite" begin="-.2"></animate>
+        </rect>
+        <rect fill="#4F5CFF" stroke="#4F5CFF" stroke-width="26" width="30" height="30" x="145" y="85">
+          <animate attributeName="opacity" calcMode="spline" dur="2.7" values="1;0;1;" keySplines=".5 0 .5 1;.5 0 .5 1" repeatCount="indefinite" begin="0"></animate>
+        </rect>
+      </svg>
+    </div>
+    <div class="alteco-wrapper">
+      <header class="alteco-header animate">
+        <div class="alteco-header__container">
+          <a href="#" class="alteco-header__logo">
+            <svg class="alteco-header__logo-icon">
+              <use xlink:href="img/symbol/svg/sprite.symbol.svg#logo"></use>
+            </svg>
+          </a>
+          <div class="alteco-header__alteco-menu alteco-menu">
+            <nav class="alteco-menu__body">
+              <ul class="alteco-menu__list">
+                <li class="alteco-menu__item">
+                  <a href="#" class="alteco-menu__link">о курсе</a>
+                </li>
+                <li class="alteco-menu__item">
+                  <a href="#" class="alteco-menu__link">программа</a>
+                </li>
+                <li class="alteco-menu__item">
+                  <a href="#" class="alteco-menu__link">отзывы</a>
+                </li>
+                <li class="alteco-menu__item">
+                  <a href="#" class="alteco-menu__link">тарифы</a>
+                </li>
+                <li class="alteco-menu__item">
+                  <a href="#" class="alteco-menu__link">рассрочка</a>
+                </li>
+              </ul>
+            </nav>
+          </div>
+          <div class="alteco-header__actions">
+            <a class="alteco-header__link" href="#"><span class="alteco-header__link-text">Войти в телеграм-бот</span>
+              <svg class="alteco-header__link-icon">
+                <use xlink:href="img/symbol/svg/sprite.symbol.svg#tg"></use>
+              </svg></a>
+          </div>
+          <button type="button" class="icon-alteco-menu">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </header>
+      <main class="alteco-main">
+        <section class="alteco-hero">
+          <div class="alteco-hero__container">
+            <div class="alteco-hero__content">
+              <h1 class="alteco-hero__title alteco-title">Идеи</h1>
+              <form class="alteco-hero__alteco-filters alteco-filters">
+                <h2 class="alteco-filters__title">Фильтры</h2>
+                <ul class="alteco-filters__list">
+                  <li class="alteco-filters__item alteco-alteco-filter-item">
+                    <h3 class="alteco-filter-item__title">Цель</h3>
+                    <div class="alteco-filter-item__alteco-options alteco-options">
+                      <div class="alteco-options__item">
+                        <input id="target-1" type="radio" name="target" class="alteco-options__input" />
+                        <label for="target-1" class="alteco-options__label">Рост капитала</label>
+                      </div>
+                      <div class="alteco-options__item">
+                        <input id="target-2" type="radio" name="target" class="alteco-options__input" checked />
+                        <label for="target-2" class="alteco-options__label">Пассивный доход</label>
+                      </div>
+                      <div class="alteco-options__item">
+                        <input id="target-3" type="radio" name="target" class="alteco-options__input" />
+                        <label for="target-3" class="alteco-options__label">Защита</label>
+                      </div>
+                    </div>
+                  </li>
+                  <li class="alteco-filters__item alteco-filter-item">
+                    <h3 class="alteco-filter-item__title">Горизонт</h3>
+                    <div class="alteco-filter-item__alteco-options alteco-options">
+                      <div class="alteco-options__item">
+                        <input id="deadlines-1" type="radio" name="deadlines" class="alteco-options__input" />
+                        <label for="deadlines-1" class="alteco-options__label">2-6 мес</label>
+                      </div>
+                      <div class="alteco-options__item">
+                        <input id="deadlines-2" type="radio" name="deadlines" class="alteco-options__input" checked />
+                        <label for="deadlines-2" class="alteco-options__label">6-12 мес</label>
+                      </div>
+                      <div class="alteco-options__item">
+                        <input id="deadlines-3" type="radio" name="deadlines" class="alteco-options__input" />
+                        <label for="deadlines-3" class="alteco-options__label">12+ мес</label>
+                      </div>
+                    </div>
+                  </li>
+                  <li class="alteco-filters__item alteco-filter-item">
+                    <h3 class="alteco-filter-item__title">Бюджет</h3>
+                    <div class="alteco-filter-item__alteco-options alteco-options">
+                      <div class="alteco-options__item">
+                        <input id="budget-1" type="radio" name="budget" class="alteco-options__input" />
+                        <label for="budget-1" class="alteco-options__label">10 000₽</label>
+                      </div>
+                      <div class="alteco-options__item">
+                        <input id="budget-2" type="radio" name="budget" class="alteco-options__input" checked />
+                        <label for="budget-2" class="alteco-options__label">50 000₽</label>
+                      </div>
+                      <div class="alteco-options__item">
+                        <input id="budget-3" type="radio" name="budget" class="alteco-options__input" />
+                        <label for="budget-3" class="alteco-options__label">200 000₽ +</label>
+                      </div>
+                    </div>
+                  </li>
+                </ul>
+                <button type="submit" class="alteco-filters__btn alteco-button alteco-button--icon">
+                  <span class="alteco-button__text">ПОЛУЧИТЬ ИДЕИ</span>
+                  <svg class="alteco-button__icon">
+                    <use xlink:href="img/symbol/svg/sprite.symbol.svg#arrow"></use>
+                  </svg>
+                </button>
+              </form>
+            </div>
+            <div class="alteco-hero__picture">
+              <picture><source srcset="./img/hero.webp" type="image/webp"><img class="alteco-hero__image" src="./img/hero.png" alt="" /></picture>
+            </div>
+          </div>
+        </section>
+        <div class="alteco-bests">
+          <section class="alteco-section">
+            <div class="alteco-section__container">
+              <h2 class="alteco-section__title alteco-section__title--bond">3 лучшие облигации</h2>
+              <div class="alteco-section__grid">
+                <article class="alteco-asset-card">
+                  <div class="alteco-asset-card__header">
+                    <div class="alteco-asset-card__header-top">
+                      <h3 class="alteco-asset-card__title">ОФЗ-ПД 26242</h3>
+                      <div class="alteco-asset-card__risk alteco-asset-card__risk--low"> Риск: Низкий </div>
+                    </div>
+                    <div class="alteco-asset-card__subtitle">Минфин РФ</div>
+                  </div>
+                  <div class="alteco-asset-card__stat alteco-asset-stat">
+                    <div class="alteco-asset-stat__row">
+                      <span class="alteco-asset-stat__label">Доходность (YTM)</span>
+                      <span class="alteco-asset-stat__value">13.2%</span>
+                    </div>
+                    <div class="alteco-asset-stat__row">
+                      <span class="alteco-asset-stat__label">Погашение</span>
+                      <span class="alteco-asset-stat__value">окт 2026</span>
+                    </div>
+                    <div class="alteco-asset-stat__row">
+                      <span class="alteco-asset-stat__label">Купон</span>
+                      <span class="alteco-asset-stat__value">2р/год</span>
+                    </div>
+                    <div class="alteco-asset-stat__row">
+                      <span class="alteco-asset-stat__label">НКД</span>
+                      <span class="alteco-asset-stat__value">~0₽</span>
+                    </div>
+                  </div>
+                  <div class="alteco-asset-card__tags">
+                    <span class="alteco-asset-card__tag">Рубль</span>
+                    <span class="alteco-asset-card__tag">Ликвидная</span>
+                  </div>
+                  <div class="alteco-asset-card__footer">
+                    <a class="alteco-asset-card__link-more" href="#">Подробнее</a>
+                    <a href="#" class="alteco-asset-card__btn-buy alteco-button">Купить</a>
+                  </div>
+                </article>
+                <article class="alteco-asset-card">
+                  <div class="alteco-asset-card__header">
+                    <div class="alteco-asset-card__header-top">
+                      <h3 class="alteco-asset-card__title">РЖД 1Р-17R</h3>
+                      <div class="alteco-asset-card__risk alteco-asset-card__risk--moderate"> Риск: Средний </div>
+                    </div>
+                    <div class="alteco-asset-card__subtitle">ПАО РЖД</div>
+                  </div>
+                  <div class="alteco-asset-card__stat alteco-asset-stat">
+                    <div class="alteco-asset-stat__row">
+                      <span class="alteco-asset-stat__label">Доходность (YTM)</span>
+                      <span class="alteco-asset-stat__value">13.2%</span>
+                    </div>
+                    <div class="alteco-asset-stat__row">
+                      <span class="alteco-asset-stat__label">Погашение</span>
+                      <span class="alteco-asset-stat__value">окт 2026</span>
+                    </div>
+                    <div class="alteco-asset-stat__row">
+                      <span class="alteco-asset-stat__label">Купон</span>
+                      <span class="alteco-asset-stat__value">2р/год</span>
+                    </div>
+                    <div class="alteco-asset-stat__row">
+                      <span class="alteco-asset-stat__label">Оферта</span>
+                      <span class="alteco-asset-stat__value">нет</span>
+                    </div>
+                  </div>
+                  <div class="alteco-asset-card__tags">
+                    <span class="alteco-asset-card__tag">Рубль</span>
+                    <span class="alteco-asset-card__tag">Ликвидная</span>
+                  </div>
+                  <div class="alteco-asset-card__footer">
+                    <a class="alteco-asset-card__link-more" href="#">Подробнее</a>
+                    <a href="#" class="alteco-asset-card__btn-buy alteco-button">Купить</a>
+                  </div>
+                </article>
+                <article class="alteco-asset-card">
+                  <div class="alteco-asset-card__header">
+                    <div class="alteco-asset-card__header-top">
+                      <h3 class="alteco-asset-card__title">Газпром нефть ВО-12</h3>
+                      <div class="alteco-asset-card__risk alteco-asset-card__risk--hight"> Риск: Высокий </div>
+                    </div>
+                    <div class="alteco-asset-card__subtitle">Газпром нефть</div>
+                  </div>
+                  <div class="alteco-asset-card__stat alteco-asset-stat">
+                    <div class="alteco-asset-stat__row">
+                      <span class="alteco-asset-stat__label">Доходность (YTM)</span>
+                      <span class="alteco-asset-stat__value">13.2%</span>
+                    </div>
+                    <div class="alteco-asset-stat__row">
+                      <span class="alteco-asset-stat__label">Погашение</span>
+                      <span class="alteco-asset-stat__value">окт 2026</span>
+                    </div>
+                    <div class="alteco-asset-stat__row">
+                      <span class="alteco-asset-stat__label">Купон</span>
+                      <span class="alteco-asset-stat__value">2р/год</span>
+                    </div>
+                  </div>
+                  <div class="alteco-asset-card__tags">
+                    <span class="alteco-asset-card__tag">Рубль</span>
+                    <span class="alteco-asset-card__tag">Ликвидная</span>
+                  </div>
+                  <div class="alteco-asset-card__footer">
+                    <a class="alteco-asset-card__link-more" href="#">Подробнее</a>
+                    <a href="#" class="alteco-asset-card__btn-buy alteco-button">Купить</a>
+                  </div>
+                </article>
+              </div>
+              <a href="#" class="alteco-section__btn-more alteco-button alteco-button--transparent">Показать еще</a>
+            </div>
+          </section>
+          <section class="alteco-section">
+            <div class="alteco-section__container">
+              <h2 class="alteco-section__title alteco-section__title--euro"> 3 лучшие еврооблигации </h2>
+              <div class="alteco-section__grid">
+                <article class="alteco-asset-card">
+                  <div class="alteco-asset-card__header">
+                    <div class="alteco-asset-card__header-top">
+                      <h3 class="alteco-asset-card__title">ABB Capital 27</h3>
+                      <div class="alteco-asset-card__risk alteco-asset-card__risk--low"> Риск: Низкий </div>
+                    </div>
+                    <div class="alteco-asset-card__subtitle">ABB USD</div>
+                  </div>
+                  <div class="alteco-asset-card__stat alteco-asset-stat">
+                    <div class="alteco-asset-stat__row">
+                      <span class="alteco-asset-stat__label">Доходность (YTM)</span>
+                      <span class="alteco-asset-stat__value">13.2%</span>
+                    </div>
+                    <div class="alteco-asset-stat__row">
+                      <span class="alteco-asset-stat__label">Погашение</span>
+                      <span class="alteco-asset-stat__value">окт 2026</span>
+                    </div>
+                    <div class="alteco-asset-stat__row">
+                      <span class="alteco-asset-stat__label">Купон</span>
+                      <span class="alteco-asset-stat__value">2р/год</span>
+                    </div>
+                  </div>
+                  <div class="alteco-asset-card__tags">
+                    <span class="alteco-asset-card__tag">USD</span>
+                    <span class="alteco-asset-card__tag">Купон 1-2 раза/год</span>
+                  </div>
+                  <div class="alteco-asset-card__footer">
+                    <a class="alteco-asset-card__link-more" href="#">Подробнее</a>
+                    <a href="#" class="alteco-asset-card__btn-buy alteco-button">Купить</a>
+                  </div>
+                </article>
+                <article class="alteco-asset-card">
+                  <div class="alteco-asset-card__header">
+                    <div class="alteco-asset-card__header-top">
+                      <h3 class="alteco-asset-card__title">Severstal 28</h3>
+                      <div class="alteco-asset-card__risk alteco-asset-card__risk--low"> Риск: Низкий </div>
+                    </div>
+                    <div class="alteco-asset-card__subtitle">Severstal 28</div>
+                  </div>
+                  <div class="alteco-asset-card__stat alteco-asset-stat">
+                    <div class="alteco-asset-stat__row">
+                      <span class="alteco-asset-stat__label">Доходность (YTM)</span>
+                      <span class="alteco-asset-stat__value">13.2%</span>
+                    </div>
+                    <div class="alteco-asset-stat__row">
+                      <span class="alteco-asset-stat__label">Погашение</span>
+                      <span class="alteco-asset-stat__value">окт 2026</span>
+                    </div>
+                    <div class="alteco-asset-stat__row">
+                      <span class="alteco-asset-stat__label">Купон</span>
+                      <span class="alteco-asset-stat__value">2р/год</span>
+                    </div>
+                  </div>
+                  <div class="alteco-asset-card__tags">
+                    <span class="alteco-asset-card__tag">USD</span>
+                    <span class="alteco-asset-card__tag">Купон 1-2 раза/год</span>
+                  </div>
+                  <div class="alteco-asset-card__footer">
+                    <a class="alteco-asset-card__link-more" href="#">Подробнее</a>
+                    <a href="#" class="alteco-asset-card__btn-buy alteco-button">Купить</a>
+                  </div>
+                </article>
+                <article class="alteco-asset-card">
+                  <div class="alteco-asset-card__header">
+                    <div class="alteco-asset-card__header-top">
+                      <h3 class="alteco-asset-card__title">EVRAZ 27</h3>
+                      <div class="alteco-asset-card__risk alteco-asset-card__risk--low"> Риск: Низкий </div>
+                    </div>
+                    <div class="alteco-asset-card__subtitle">EVRAZ 27</div>
+                  </div>
+                  <div class="alteco-asset-card__stat alteco-asset-stat">
+                    <div class="alteco-asset-stat__row">
+                      <span class="alteco-asset-stat__label">Доходность (YTM)</span>
+                      <span class="alteco-asset-stat__value">13.2%</span>
+                    </div>
+                    <div class="alteco-asset-stat__row">
+                      <span class="alteco-asset-stat__label">Погашение</span>
+                      <span class="alteco-asset-stat__value">окт 2026</span>
+                    </div>
+                    <div class="alteco-asset-stat__row">
+                      <span class="alteco-asset-stat__label">Купон</span>
+                      <span class="alteco-asset-stat__value">2р/год</span>
+                    </div>
+                  </div>
+                  <div class="alteco-asset-card__tags">
+                    <span class="alteco-asset-card__tag">USD</span>
+                    <span class="alteco-asset-card__tag">Купон 1-2 раза/год</span>
+                  </div>
+                  <div class="alteco-asset-card__footer">
+                    <a class="alteco-asset-card__link-more" href="#">Подробнее</a>
+                    <a href="#" class="alteco-asset-card__btn-buy alteco-button">Купить</a>
+                  </div>
+                </article>
+              </div>
+              <a href="#" class="alteco-section__btn-more alteco-button alteco-button--transparent">Показать еще</a>
+            </div>
+          </section>
+          <section class="alteco-section">
+            <div class="alteco-section__container">
+              <h2 class="alteco-section__title alteco-section__title--stock">3 лучшие акции</h2>
+              <div class="alteco-section__grid">
+                <article class="alteco-asset-card">
+                  <div class="alteco-asset-card__header">
+                    <div class="alteco-asset-card__header-top">
+                      <h3 class="alteco-asset-card__title">Сбербанк (SBER)</h3>
+                      <div class="alteco-asset-card__risk alteco-asset-card__risk--low"> Риск: Низкий </div>
+                    </div>
+                    <div class="alteco-asset-card__subtitle">Акция</div>
+                  </div>
+                  <div class="alteco-asset-card__stat alteco-asset-stat">
+                    <div class="alteco-asset-stat__row">
+                      <span class="alteco-asset-stat__label">Потенциал роста </span>
+                      <span class="alteco-asset-stat__value">+18%</span>
+                    </div>
+                    <div class="alteco-asset-stat__row">
+                      <span class="alteco-asset-stat__label">Горизонт</span>
+                      <span class="alteco-asset-stat__value">3-6 мес</span>
+                    </div>
+                    <div class="alteco-asset-stat__row">
+                      <span class="alteco-asset-stat__label">Дивиденды</span>
+                      <span class="alteco-asset-stat__value">7-8%</span>
+                    </div>
+                  </div>
+                  <div class="alteco-asset-card__tags">
+                    <span class="alteco-asset-card__tag">Фундаментал</span>
+                    <span class="alteco-asset-card__tag">События</span>
+                  </div>
+                  <div class="alteco-asset-card__footer">
+                    <a class="alteco-asset-card__link-more" href="#">Подробнее</a>
+                    <a href="#" class="alteco-asset-card__btn-buy alteco-button">Купить</a>
+                  </div>
+                </article>
+                <article class="alteco-asset-card">
+                  <div class="alteco-asset-card__header">
+                    <div class="alteco-asset-card__header-top">
+                      <h3 class="alteco-asset-card__title">Сбербанк (SBER)</h3>
+                      <div class="alteco-asset-card__risk alteco-asset-card__risk--low"> Риск: Низкий </div>
+                    </div>
+                    <div class="alteco-asset-card__subtitle">Акция</div>
+                  </div>
+                  <div class="alteco-asset-card__stat alteco-asset-stat">
+                    <div class="alteco-asset-stat__row">
+                      <span class="alteco-asset-stat__label">Потенциал роста </span>
+                      <span class="alteco-asset-stat__value">+18%</span>
+                    </div>
+                    <div class="alteco-asset-stat__row">
+                      <span class="alteco-asset-stat__label">Горизонт</span>
+                      <span class="alteco-asset-stat__value">3-6 мес</span>
+                    </div>
+                    <div class="alteco-asset-stat__row">
+                      <span class="alteco-asset-stat__label">Дивиденды</span>
+                      <span class="alteco-asset-stat__value">7-8%</span>
+                    </div>
+                  </div>
+                  <div class="alteco-asset-card__tags">
+                    <span class="alteco-asset-card__tag">Фундаментал</span>
+                    <span class="alteco-asset-card__tag">События</span>
+                  </div>
+                  <div class="alteco-asset-card__footer">
+                    <a class="alteco-asset-card__link-more" href="#">Подробнее</a>
+                    <a href="#" class="alteco-asset-card__btn-buy alteco-button">Купить</a>
+                  </div>
+                </article>
+                <article class="alteco-asset-card">
+                  <div class="alteco-asset-card__header">
+                    <div class="alteco-asset-card__header-top">
+                      <h3 class="alteco-asset-card__title">Яндекс (YNDX)</h3>
+                      <div class="alteco-asset-card__risk alteco-asset-card__risk--low"> Риск: Низкий </div>
+                    </div>
+                    <div class="alteco-asset-card__subtitle">Акция</div>
+                  </div>
+                  <div class="alteco-asset-card__stat alteco-asset-stat">
+                    <div class="alteco-asset-stat__row">
+                      <span class="alteco-asset-stat__label">Потенциал роста </span>
+                      <span class="alteco-asset-stat__value">+18%</span>
+                    </div>
+                    <div class="alteco-asset-stat__row">
+                      <span class="alteco-asset-stat__label">Горизонт</span>
+                      <span class="alteco-asset-stat__value">3-6 мес</span>
+                    </div>
+                    <div class="alteco-asset-stat__row">
+                      <span class="alteco-asset-stat__label">Дивиденды</span>
+                      <span class="alteco-asset-stat__value">7-8%</span>
+                    </div>
+                  </div>
+                  <div class="alteco-asset-card__tags">
+                    <span class="alteco-asset-card__tag">Фундаментал</span>
+                    <span class="alteco-asset-card__tag">События</span>
+                  </div>
+                  <div class="alteco-asset-card__footer">
+                    <a class="alteco-asset-card__link-more" href="#">Подробнее</a>
+                    <a href="#" class="alteco-asset-card__btn-buy alteco-button">Купить</a>
+                  </div>
+                </article>
+              </div>
+              <a href="#" class="alteco-section__btn-more alteco-button alteco-button--transparent">Показать еще</a>
+            </div>
+          </section>
+          <section class="alteco-section">
+            <div class="alteco-section__container">
+              <h2 class="alteco-section__title alteco-section__title--fund">3 лучших фонда</h2>
+              <div class="alteco-section__grid">
+                <article class="alteco-asset-card">
+                  <div class="alteco-asset-card__header">
+                    <div class="alteco-asset-card__header-top">
+                      <h3 class="alteco-asset-card__title">FXIT (FXIT)</h3>
+                      <div class="alteco-asset-card__risk alteco-asset-card__risk--low"> Риск: Низкий </div>
+                    </div>
+                    <div class="alteco-asset-card__subtitle">Фонд</div>
+                  </div>
+                  <div class="alteco-asset-card__stat alteco-asset-stat">
+                    <div class="alteco-asset-stat__row">
+                      <span class="alteco-asset-stat__label">Доходность 1 год </span>
+                      <span class="alteco-asset-stat__value">+24%</span>
+                    </div>
+                    <div class="alteco-asset-stat__row">
+                      <span class="alteco-asset-stat__label">Коммисмия</span>
+                      <span class="alteco-asset-stat__value">0.8%</span>
+                    </div>
+                    <div class="alteco-asset-stat__row">
+                      <span class="alteco-asset-stat__label">Состав</span>
+                      <span class="alteco-asset-stat__value">Техи США</span>
+                    </div>
+                  </div>
+                  <div class="alteco-asset-card__tags">
+                    <span class="alteco-asset-card__tag">Диверсификация</span>
+                  </div>
+                  <div class="alteco-asset-card__footer">
+                    <a class="alteco-asset-card__link-more" href="#">Подробнее</a>
+                    <a href="#" class="alteco-asset-card__btn-buy alteco-button">Купить</a>
+                  </div>
+                </article>
+                <article class="alteco-asset-card">
+                  <div class="alteco-asset-card__header">
+                    <div class="alteco-asset-card__header-top">
+                      <h3 class="alteco-asset-card__title">VTBE (VTBE)</h3>
+                      <div class="alteco-asset-card__risk alteco-asset-card__risk--low"> Риск: Низкий </div>
+                    </div>
+                    <div class="alteco-asset-card__subtitle">Фонд</div>
+                  </div>
+                  <div class="alteco-asset-card__stat alteco-asset-stat">
+                    <div class="alteco-asset-stat__row">
+                      <span class="alteco-asset-stat__label">Доходность 1 год </span>
+                      <span class="alteco-asset-stat__value">+24%</span>
+                    </div>
+                    <div class="alteco-asset-stat__row">
+                      <span class="alteco-asset-stat__label">Коммисмия</span>
+                      <span class="alteco-asset-stat__value">0.8%</span>
+                    </div>
+                    <div class="alteco-asset-stat__row">
+                      <span class="alteco-asset-stat__label">Состав</span>
+                      <span class="alteco-asset-stat__value">Еврооблигации</span>
+                    </div>
+                  </div>
+                  <div class="alteco-asset-card__tags">
+                    <span class="alteco-asset-card__tag">Диверсификация</span>
+                  </div>
+                  <div class="alteco-asset-card__footer">
+                    <a class="alteco-asset-card__link-more" href="#">Подробнее</a>
+                    <a href="#" class="alteco-asset-card__btn-buy alteco-button">Купить</a>
+                  </div>
+                </article>
+                <article class="alteco-asset-card">
+                  <div class="alteco-asset-card__header">
+                    <div class="alteco-asset-card__header-top">
+                      <h3 class="alteco-asset-card__title">TMOS (TMOS)</h3>
+                      <div class="alteco-asset-card__risk alteco-asset-card__risk--low"> Риск: Низкий </div>
+                    </div>
+                    <div class="alteco-asset-card__subtitle">Фонд</div>
+                  </div>
+                  <div class="alteco-asset-card__stat alteco-asset-stat">
+                    <div class="alteco-asset-stat__row">
+                      <span class="alteco-asset-stat__label">Доходность 1 год </span>
+                      <span class="alteco-asset-stat__value">+24%</span>
+                    </div>
+                    <div class="alteco-asset-stat__row">
+                      <span class="alteco-asset-stat__label">Коммисмия</span>
+                      <span class="alteco-asset-stat__value">0.8%</span>
+                    </div>
+                    <div class="alteco-asset-stat__row">
+                      <span class="alteco-asset-stat__label">Состав</span>
+                      <span class="alteco-asset-stat__value">Индекс МосБиржи</span>
+                    </div>
+                  </div>
+                  <div class="alteco-asset-card__tags">
+                    <span class="alteco-asset-card__tag">Диверсификация</span>
+                  </div>
+                  <div class="alteco-asset-card__footer">
+                    <a class="alteco-asset-card__link-more" href="#">Подробнее</a>
+                    <a href="#" class="alteco-asset-card__btn-buy alteco-button">Купить</a>
+                  </div>
+                </article>
+              </div>
+              <a href="#" class="alteco-section__btn-more alteco-button alteco-button--transparent">Показать еще</a>
+            </div>
+          </section>
+          <section class="alteco-section">
+            <div class="alteco-section__container">
+              <h2 class="alteco-section__title alteco-section__title--crypto"> 3 лучших криптовалюты на месяц </h2>
+              <div class="alteco-section__grid">
+                <article class="alteco-asset-card">
+                  <div class="alteco-asset-card__header">
+                    <div class="alteco-asset-card__header-top">
+                      <h3 class="alteco-asset-card__title">Ondo (ONDO)</h3>
+                      <div class="alteco-asset-card__risk alteco-asset-card__risk--low"> Риск: Низкий </div>
+                    </div>
+                    <div class="alteco-asset-card__subtitle">Криптовалюта</div>
+                  </div>
+                  <div class="alteco-asset-card__stat alteco-asset-stat">
+                    <div class="alteco-asset-stat__row">
+                      <span class="alteco-asset-stat__label">TVL/Активность</span>
+                      <span class="alteco-asset-stat__value">$560m</span>
+                    </div>
+                    <div class="alteco-asset-stat__row">
+                      <span class="alteco-asset-stat__label">Ниже АТН </span>
+                      <span class="alteco-asset-stat__value">-35%</span>
+                    </div>
+                    <div class="alteco-asset-stat__row">
+                      <span class="alteco-asset-stat__label">RWA/токенизация трежерис, рост TVL</span>
+                    </div>
+                  </div>
+                  <div class="alteco-asset-card__tags">
+                    <span class="alteco-asset-card__tag">Тренд</span>
+                  </div>
+                  <div class="alteco-asset-card__footer">
+                    <a class="alteco-asset-card__link-more" href="#">Подробнее</a>
+                    <a href="#" class="alteco-asset-card__btn-buy alteco-button">Купить</a>
+                  </div>
+                </article>
+                <article class="alteco-asset-card">
+                  <div class="alteco-asset-card__header">
+                    <div class="alteco-asset-card__header-top">
+                      <h3 class="alteco-asset-card__title">Stacks (STX)</h3>
+                      <div class="alteco-asset-card__risk alteco-asset-card__risk--low"> Риск: Низкий </div>
+                    </div>
+                    <div class="alteco-asset-card__subtitle">Криптовалюта</div>
+                  </div>
+                  <div class="alteco-asset-card__stat alteco-asset-stat">
+                    <div class="alteco-asset-stat__row">
+                      <span class="alteco-asset-stat__label">Ниже АТН </span>
+                      <span class="alteco-asset-stat__value">-28%</span>
+                    </div>
+                    <div class="alteco-asset-stat__row">
+                      <span class="alteco-asset-stat__label">Bitcoin L2, экосистема BRC </span>
+                    </div>
+                  </div>
+                  <div class="alteco-asset-card__tags">
+                    <span class="alteco-asset-card__tag">Тренд</span>
+                  </div>
+                  <div class="alteco-asset-card__footer">
+                    <a class="alteco-asset-card__link-more" href="#">Подробнее</a>
+                    <a href="#" class="alteco-asset-card__btn-buy alteco-button">Купить</a>
+                  </div>
+                </article>
+                <article class="alteco-asset-card">
+                  <div class="alteco-asset-card__header">
+                    <div class="alteco-asset-card__header-top">
+                      <h3 class="alteco-asset-card__title">Chainlink (LINK)</h3>
+                      <div class="alteco-asset-card__risk alteco-asset-card__risk--low"> Риск: Низкий </div>
+                    </div>
+                    <div class="alteco-asset-card__subtitle">Криптовалюта</div>
+                  </div>
+                  <div class="alteco-asset-card__stat alteco-asset-stat">
+                    <div class="alteco-asset-stat__row">
+                      <span class="alteco-asset-stat__label">Ниже АТН </span>
+                      <span class="alteco-asset-stat__value">-28%</span>
+                    </div>
+                    <div class="alteco-asset-stat__row">
+                      <span class="alteco-asset-stat__label">Bitcoin L2, экосистема BRC </span>
+                    </div>
+                  </div>
+                  <div class="alteco-asset-card__tags">
+                    <span class="alteco-asset-card__tag">Тренд</span>
+                  </div>
+                  <div class="alteco-asset-card__footer">
+                    <a class="alteco-asset-card__link-more" href="#">Подробнее</a>
+                    <a href="#" class="alteco-asset-card__btn-buy alteco-button">Купить</a>
+                  </div>
+                </article>
+              </div>
+              <a href="#" class="alteco-section__btn-more alteco-button alteco-button--transparent">Показать еще</a>
+            </div>
+          </section>
+        </div>
+      </main>
+      <footer class="alteco-footer">
+        <div class="alteco-footer__container">
+          <div class="alteco-footer__header">
+            <svg class="alteco-footer__logo">
+              <use xlink:href="img/symbol/svg/sprite.symbol.svg#logo-footer"></use>
+            </svg>
+            <p class="alteco-footer__copy">© Alteco 2022</p>
+          </div>
+          <div class="alteco-footer__info">
+            <div class="alteco-footer__column">
+              <span>Лицензия на предоставление</span>
+              <span> образовательных услуг</span>
+              <span> №6895 от 4.06.2021 г.</span>
+            </div>
+            <div class="alteco-footer__column">
+              <span>ИП Кожевников Александр</span>
+              <span> Сергеевич, ИНН 590616183923, </span>
+              <span>ОГРН 320595800045637</span>
+            </div>
+            <div class="alteco-footer__column">
+              <a href="№" target="_blank" rel="noopener"> Телеграм @ALTECO_help </a>
+              <a href="mailto:info@alteco.getcourse.ru"> info@alteco.getcourse.ru </a>
+              <a href="#"> Политика конфиденциальности </a>
+            </div>
+            <div class="alteco-footer__column">
+              <a href="tel:+79581002409">+7 (958) 100-24-09</a>
+              <a href="tel:+79303337150">+7 (930) 333-71-50</a>
+            </div>
+            <div class="alteco-footer__column"><a class="alteco-footer__column-link" href="#"> Разработка <br /> сайта Eglit </a></div>
+          </div>
+        </div>
+      </footer>
+    </div>
+    <script type="text/javascript" src="./js/all-116aa99400.js"></script>
+  </body>
+
+</html>
